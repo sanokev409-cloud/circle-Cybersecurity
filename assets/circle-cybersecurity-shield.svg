@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 325" role="img" aria-label="Circle Cybersecurity broken shield and forward arrow emblem">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 325" role="img" aria-label="Circle Cybersecurity shield and forward arrow emblem">
 <g fill="#0b0d10">
-<path d="M141.5 0 47 35 48 124 146 124 141.5 0Z"/>
-<path d="M141.5 0 236 35 235 105 Q234 232 141.5 325 L141.5 224 190 173 141.5 130Z"/>
-<path d="M55 177 141.5 157 141.5 325 Q92 296 55 226 L38 190Z"/>
-</g>
-</svg>
+<path d="M0 39 136 0 136 124 176 153 0 153Z"/>
+<path d="M146 0 283 39 283 107Q276 237 146 325L146 194 231 130 146 76Z"/>
+<path d="M19 177 176 153 136 194 136 325Q63 287 19 177Z"/>
+</g></svg>
